@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ventricle-indices"
+version = "0.3.0"
+description = "Evans, semi-Evans, z-Evans, callosal angle and ventricular volume asymmetry from brain MRI segmentations"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Niyazi Acer"}]
+dependencies = ["numpy", "scipy", "nibabel", "matplotlib"]
+
+[project.scripts]
+ventricle-indices = "ventricle_indices.cli:main"

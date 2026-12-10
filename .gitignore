@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.nii
+*.nii.gz
+*.mgz
+*_qc.png
+*_indices.json
+DURUM.md
